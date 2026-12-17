@@ -12,4 +12,4 @@ Ever use the "Testnav Method" and cant find links out of github? well this repo 
 [croxyproxy](https://Croxyproxy.com)
 [Classroom 6x](https://sites.google.com/view/classroom6x)
 [chess](https://chess.com)
-[openfront](openfront.io)
+[openfront](https://openfront.io)
