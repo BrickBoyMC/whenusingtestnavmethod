@@ -1,7 +1,7 @@
 # Useful links for the TestNav method
 Ever use the "Testnav Method" and cant find links out of github? well this repo is basically just a readme.md that is just full of links.
 
-[https://google.com](url)
+[Google](https://google.com)
 [youtube.com](url)
 [gemini.google.com](url)
 [poki.com](url)
