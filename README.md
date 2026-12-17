@@ -9,3 +9,4 @@ Ever use the "Testnav Method" and cant find links out of github? well this repo 
 [eaglercraft](https://eaglercraft.com)
 [1shows](https://1shows.org)
 [DuckDuckGo](https://duckduckgo.com)
+[croxyproxy](https://Croxyproxy.com)
