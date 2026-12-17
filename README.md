@@ -10,5 +10,4 @@ Ever use the "Testnav Method" and cant find links out of github? well this repo 
 [1shows](https://1shows.org)
 [DuckDuckGo](https://duckduckgo.com)
 [croxyproxy](https://Croxyproxy.com)
-[Classroom 6x](https://sites.google.com
-/view/classroom6x)
+[Classroom 6x](https://sites.google.com/view/classroom6x)
