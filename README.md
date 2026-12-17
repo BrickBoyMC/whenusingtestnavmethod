@@ -11,3 +11,5 @@ Ever use the "Testnav Method" and cant find links out of github? well this repo 
 [DuckDuckGo](https://duckduckgo.com)
 [croxyproxy](https://Croxyproxy.com)
 [Classroom 6x](https://sites.google.com/view/classroom6x)
+[chess](https://chess.com)
+[openfront](openfront.io)
